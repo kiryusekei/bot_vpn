@@ -1,0 +1,10 @@
+U=$(systemctl show -p User --value xray)
+G=$(systemctl show -p Group --value xray)
+[ -z "$U" ] && U=root
+[ -z "$G" ] && G=$(id -gn "$U")
+
+chown -R "$U:$G" /var/log/xray
+chmod 755 /var/log/xray
+chmod 644 /var/log/xray/*.log
+
+systemctl restart xray
