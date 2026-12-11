@@ -1,0 +1,6 @@
+root@ubuntu:~# openssl x509 -in /etc/xray/xray.crt -noout -subject -issuer -dates
+subject=CN = kuhaku.zerossh.web.id
+issuer=C = US, O = Let's Encrypt, CN = YE1
+notBefore=Nov 22 22:39:49 2026 GMT
+notAfter=Feb 20 22:39:48 2027 GMT
+root@ubuntu:~#
